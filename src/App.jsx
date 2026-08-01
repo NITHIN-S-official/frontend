@@ -11,7 +11,7 @@ function App({ cart, setCart }) {
 
   async function fetchProducts() {
 
-    const data = await fetch("http://localhost:5555/getproduct");
+    const data = await fetch("https://backend-j17n.onrender.com/getproduct");
     const response = await data.json();
     setProducts(response);
   }
